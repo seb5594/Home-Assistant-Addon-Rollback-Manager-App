@@ -1,6 +1,6 @@
 ARG BUILD_FROM=ghcr.io/seb5594/home-assistant-base:3.25
 
-# renovate: datasource=repology depName=alpine_3_24/jq
+# renovate: datasource=repology depName=alpine_3_25/jq
 ARG JQ_VERSION=1.8.2-r0
 # renovate: datasource=repology depName=alpine_3_22/jq
 ARG JQ_VERSION_LEGACY=1.8.2-r0
