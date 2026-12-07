@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/seb5594/home-assistant-base:3.24-2026.11.0
+ARG BUILD_FROM=ghcr.io/seb5594/home-assistant-base:3.25
 
 # renovate: datasource=repology depName=alpine_3_24/jq
 ARG JQ_VERSION=1.8.2-r0
